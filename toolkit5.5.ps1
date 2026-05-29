@@ -1,3 +1,9 @@
+<#
+Script from follwing site:
+https://www.dropbox.com/scl/fi/fweqhius2geo2pogrdy3f/Toolkit-55.ps1?rlkey=xt1yx2p597gtkeaa6ttpxzdof&e=1&st=chqmjiqc&dl=0
+https://www.dropbox.com/scl/fi/fweqhius2geo2pogrdy3f/Toolkit-55.ps1?rlkey=xt1yx2p597gtkeaa6ttpxzdof&e=1&st=chqmjiqc&dl=0
+#>
+
 # Creates vCenter 5.5 and ESXi certificates and related files
 # Do not use with vCenter 5.1. Run on the vCenter 5.5 server. 
 # 
